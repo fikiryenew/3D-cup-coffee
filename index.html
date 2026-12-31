@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Animated Coffee Cup Mascot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <!-- Floating Depth-of-Field Coffee Beans -->
+    <div class="beans-layer" id="beansLayer" aria-hidden="true"></div>
+
+    <!-- Mascot Scene with 3D Perspective -->
+    <div class="mascot-scene" id="mascotScene">
+      <div class="mascot-rig" id="mascotRig" data-expression="happy">
+        <!-- Soft Floor Shadow -->
+        <div class="ground-shadow"></div>
+
+        <!-- Matching Ceramic Saucer with Gold Trim -->
+        <div class="saucer">
+          <div class="saucer-rim"></div>
+          <div class="saucer-gold-trim"></div>
+          <div class="saucer-well"></div>
+          <div class="saucer-cup-shadow"></div>
+        </div>
+
+        <!-- Cup + Arms Container -->
+        <div class="cup-body-group" id="cupGroup">
+          <!-- Rising Steam -->
+          <div class="steam-layer" id="steamLayer" aria-hidden="true"></div>
+
+          <!-- Sculpted Golden Handle -->
+          <div class="cup-handle">
+            <div class="handle-highlight"></div>
+            <div class="handle-shadow"></div>
+          </div>
+
+          <!-- Left & Right Animated Arms -->
+          <div class="arm arm-left" id="armLeft">
+            <div class="hand"></div>
+          </div>
+          <div class="arm arm-right" id="armRight">
+            <div class="hand"></div>
+          </div>
+
+          <!-- Tapered Ceramic Cup Foot Ring -->
+          <div class="cup-foot"></div>
+
+          <!-- Main Cream Ceramic Cup Body -->
+          <div class="cup">
+            <!-- Coffee Rim & Espresso / Latte Art Surface -->
+            <div class="cup-rim">
+              <div class="coffee-surface">
+                <div class="crema-ring"></div>
+                <div class="coffee-shine"></div>
+                <svg class="latte-heart" viewBox="0 0 100 90" aria-hidden="true">
+                  <path
+                    d="M50 82 C46 78 12 52 12 28 C12 14 23 5 35 5 C43 5 48 10 50 15 C52 10 57 5 65 5 C77 5 88 14 88 28 C88 52 54 78 50 82 Z"
+                    fill="#f8efe2"
+                  />
+                  <path
+                    d="M50 68 C47 65 26 48 26 32 C26 24 32 18 39 18 C44 18 48 22 50 26 C52 22 56 18 61 18 C68 18 74 24 74 32 C74 48 53 65 50 68 Z"
+                    fill="#7d4a27"
+                    opacity="0.22"
+                  />
+                  <path
+                    d="M50 54 C48 52 36 42 36 33 C36 28 40 24 44 24 C47 24 49 26 50 29 C51 26 53 24 56 24 C60 24 64 28 64 33 C64 42 52 52 50 54 Z"
+                    fill="#f8efe2"
+                    opacity="0.9"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Cup Face -->
+            <div class="face">
+              <!-- Eyes -->
+              <div class="eyes">
+                <div class="eye eye-left">
+                  <div class="eyelash lash-1"></div>
+                  <div class="eyelash lash-2"></div>
+                  <div class="eyelash lash-3"></div>
+                  <div class="iris">
+                    <div class="pupil"></div>
+                    <div class="eye-shine big"></div>
+                    <div class="eye-shine small"></div>
+                  </div>
+                  <div class="eyelid"></div>
+                  <div class="lower-lid"></div>
+                </div>
+
+                <div class="eye eye-right">
+                  <div class="eyelash lash-1"></div>
+                  <div class="eyelash lash-2"></div>
+                  <div class="eyelash lash-3"></div>
+                  <div class="iris">
+                    <div class="pupil"></div>
+                    <div class="eye-shine big"></div>
+                    <div class="eye-shine small"></div>
+                  </div>
+                  <div class="eyelid"></div>
+                  <div class="lower-lid"></div>
+                </div>
+              </div>
+
+              <!-- Rosy Cheeks -->
+              <div class="cheek cheek-left"></div>
+              <div class="cheek cheek-right"></div>
+
+              <!-- Smiling / Expressive Mouth -->
+              <svg class="mouth" viewBox="0 0 80 45" aria-hidden="true">
+                <path class="mouth-happy" d="M18 14 Q40 38 62 14" />
+                <path class="mouth-excited" d="M16 12 Q40 44 64 12 Z" />
+                <path class="mouth-sleepy" d="M26 22 Q40 16 54 22" />
+                <ellipse class="mouth-surprised" cx="40" cy="22" rx="9" ry="12" />
+                <path class="mouth-wink" d="M22 18 Q42 36 60 12" />
+              </svg>
+            </div>
+
+            <!-- 3D Ceramic Glaze & Shadow Overlays -->
+            <div class="cup-specular"></div>
+            <div class="cup-ambient-shadow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Minimal Expression Controls -->
+    <div class="preview-controls" role="group" aria-label="Mascot Expressions">
+      <button class="expr-btn active" data-set-expr="happy">Happy</button>
+      <button class="expr-btn" data-set-expr="excited">Excited</button>
+      <button class="expr-btn" data-set-expr="wink">Wink</button>
+      <button class="expr-btn" data-set-expr="sleepy">Sleepy</button>
+      <button class="expr-btn" data-set-expr="surprised">Surprised</button>
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
